@@ -10,8 +10,6 @@ Esta carpeta contiene los archivos de resumen ejecutivo y diagramas del curso co
   - Visualizaciones
   - Diagrama de flujo del curso
 
-- **`menu_principal.ipynb`**: Menú principal e índice del curso
-
 - **`diagrama_estructura_curso.py`**: Script Python para generar el diagrama de flujo
 
 - **`diagrama_estructura_curso.png`**: Diagrama visual de la estructura completa del curso

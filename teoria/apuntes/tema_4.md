@@ -1,37 +1,6 @@
 # TEMA 4: SMART BETAS Y MODELOS MULTIFACTORIALES
 
-Esta carpeta contiene los notebooks del TEMA 4 sobre Smart Betas, modelos multifactoriales y su aplicación práctica.
-
-## Archivos en esta carpeta:
-
-- **`APT_analisis.ipynb`** (Sección 4.1):
-  - Análisis de Arbitrage Pricing Theory (APT)
-  - Modelo de Fama-French de 3 y 4 factores
-  - Análisis de factores SMB (tamaño), HML (valor) y MOM (momentum)
-  - Análisis estadístico con regresión HAC/Newey-West
-  - Rolling t-statistics para evaluar estabilidad temporal
-  - Análisis de subperíodos (pre/post 1980, pre/post 2007, etc.)
-
-- **`APT_fondo.ipynb`** (Sección 4.2):
-  - Análisis de fondos de inversión usando factores de Fama-French
-  - Uso de Style Box de Morningstar para clasificar fondos
-  - Regresión lineal entre rendimientos del fondo y factores de mercado
-  - Regresión con factores por industria
-  - Regresión con activos individuales del fondo
-  - Descomposición del alpha y beta del fondo
-
-- **`APT_Cartera.ipynb`** (Sección 4.3):
-  - Construcción de carteras multifactoriales usando aproximación Top-Down
-  - Optimización con exposiciones objetivo a factores (Value, Momentum, Beta)
-  - Matriz X con características de activos normalizadas (z-scores)
-  - Tracking de exposiciones: minimización de ||X^T w - b*||^2_W
-  - Penalización por riesgo y rotación en función objetivo
-  - Restricciones de neutralidad a mercado (beta target)
-  - Implementación práctica con CVXPY para carteras del IBEX35
-
-- **`APT_MIAX.pdf`**: Documento sobre APT (Arbitrage Pricing Theory) y Smart Betas relacionado con MIAX
-
-- **`CUESTI_1.PDF`**: Documento con cuestiones o ejercicios del TEMA 4
+Apuntes propios: conceptos clave y fórmulas del tema.
 
 ## Contenido del TEMA 4:
 

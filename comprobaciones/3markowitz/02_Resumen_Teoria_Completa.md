@@ -498,7 +498,7 @@ $$w^* = \frac{1}{2\lambda} \Sigma^{-1} \mu$$
 ### 10.3 Recursos Online
 
 - Documentación de CVXPY: https://www.cvxpy.org/
-- Notebooks teóricos en `teoria/`
+- Apuntes de teoría en `teoria/`
 
 ---
 

@@ -499,5 +499,4 @@ Los modelos factoriales son **herramientas poderosas pero imperfectas**. Su efec
 ---
 
 **Fecha**: Enero 2026  
-**Fuente**: Análisis integrado APT_MIAX.pdf + CUESTI_1.PDF  
-**Autores originales**: Alfonso Santos, Fernando Úbeda (UAM)
+**Fuente**: apuntes propios a partir del módulo de gestión de carteras del máster.
