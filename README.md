@@ -31,10 +31,10 @@ Proyecto completo para optimización de carteras con el objetivo de maximizar el
 │   ├── 2equiponderada_diversificacion/
 │   ├── 3markowitz/
 │   ├── 4seleccion_activos/
-│   └── 5analisis_multipunto/
+│   ├── 5analisis_multipunto/
+│   └── resumen/                  # RESUMEN_COMPLETO_PROYECTO.md e informe técnico (HTML/PDF)
 ├── teoria/                        # Apuntes propios de teoría (resumen y apuntes por tema)
 ├── requirements.txt              # Dependencias del proyecto
-├── RESUMEN_COMPLETO_PROYECTO.md  # Resumen detallado del proyecto
 └── RESUMEN_CORTO_PROYECTO.md     # Resumen ejecutivo con diagrama
 ```
 
@@ -91,7 +91,7 @@ Ejecutar los notebooks en `notebooks_demostracion/` en orden:
 
 - **Documentación completa**: Ver `src/README_MODULOS.md`
 - **Guía rápida**: Ver `src/README.md`
-- **Resumen completo**: Ver `RESUMEN_COMPLETO_PROYECTO.md`
+- **Resumen completo**: ver [`comprobaciones/resumen/RESUMEN_COMPLETO_PROYECTO.md`](comprobaciones/resumen/RESUMEN_COMPLETO_PROYECTO.md)
 - **Resumen ejecutivo**: Ver `RESUMEN_CORTO_PROYECTO.md`
 - **Apuntes de teoría**: Ver `teoria/resumen/Notebook_Ejecutivo_Resumen_Completo.ipynb` y `teoria/apuntes/`
 - **Comprobaciones detalladas**: Ver `comprobaciones/` (documentación por módulo)
