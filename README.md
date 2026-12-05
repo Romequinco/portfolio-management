@@ -8,7 +8,7 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-notebooks-F37626?logo=jupyter&logoColor=white)
 ![Estado](https://img.shields.io/badge/estado-entregado-2B6CB0)
 
-Máster MIAX · Gestión de carteras · Enero 2026<br>
+Máster MIAX · Gestión de carteras<br>
 Óscar Romero Quincoces
 
 [**Informe técnico (PDF)**](comprobaciones/resumen/REPORTE_TECNICO_OPTIMIZACION_CARTERAS.pdf) · [**Comparación multipunto**](notebooks_demostracion/Modulo5_Comparacion_Multipunto.ipynb) · [Resumen completo](comprobaciones/resumen/RESUMEN_COMPLETO_PROYECTO.md) · [Resumen corto](RESUMEN_CORTO_PROYECTO.md)
